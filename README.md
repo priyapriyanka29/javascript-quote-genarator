@@ -10,7 +10,7 @@ A web app that generates random motivational quotes.
 * Simple UI    
 
 ## 🛠️ Tech Used
-
+    
 * HTML
 * JavaScript
 
