@@ -6,7 +6,7 @@ A web app that generates random motivational quotes.
 
 ## 🚀 Features
 
-* Random quote generation
+* Random quote generation   
 * Simple UI      
 
 ## 🛠️ Tech Used
